@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Image Gallery Block
  * Description: Create and display photo gallery/photo album
- * Version: 2.4.3
+ * Version: 2.4.4
  * Requires PHP: 7.4
  * Requires at least: 6.5
  * Author: bPlugins
@@ -20,13 +20,13 @@ if (! defined('ABSPATH')) {
 }
 
 if ( function_exists( 'ig_fs' ) ) {
-    ig_fs()->set_basename( true, __FILE__ );
+    ig_fs()->set_basename( false, __FILE__ );
 } else {
 	// Constant
     define('BIGB_PLUGIN_VERSION', (
         isset($_SERVER['HTTP_HOST'])
         && 'localhost' === strtok(sanitize_text_field(wp_unslash($_SERVER['HTTP_HOST'])), ':')
-    ) ? time() : '2.4.3');
+    ) ? time() : '2.4.4');
     define('BIGB_DIR_URL', plugin_dir_url(__FILE__));
     define('BIGB_DIR_PATH', plugin_dir_path(__FILE__));
 	// Freemius Lite SDK bootstrap.
@@ -72,7 +72,7 @@ if ( function_exists( 'ig_fs' ) ) {
 
 			// The Freemius opt-in screen hides this plugin's menu until it is answered, so the page below
 			// would say "not allowed". Let Freemius show its opt-in first; it opens the first page after.
-			if ( function_exists( 'ig_fs' ) && ig_fs()->is_activation_mode() ) {
+			if ( function_exists( 'ig_fs' ) && ( method_exists( ig_fs(), 'is_activation_mode' ) ? ig_fs()->is_activation_mode() : ( ! get_option( '3d-image-gallery-redirect', false ) || ( isset( $_GET['page'] ) && '3d-image-gallery-opt-in' === sanitize_text_field( wp_unslash( $_GET['page'] ) ) ) ) ) ) {
 				return;
 			}
 
@@ -132,11 +132,11 @@ if ( function_exists( 'ig_fs' ) ) {
 
 	new BIGBImageGallery();
 
-}
-
 require_once BIGB_DIR_PATH . '/includes/PostType.php';
 require_once BIGB_DIR_PATH . '/includes/BlockEditor.php';
 require_once BIGB_DIR_PATH . '/includes/admin/SubMenu.php';
+require_once BIGB_DIR_PATH . '/includes/admin/Pricing.php';
+new BIGB\Pricing();
 require_once BIGB_DIR_PATH . '/includes/attribute-migration.php';
 require_once BIGB_DIR_PATH . '/includes/AttachmentInfo.php';
 require_once BIGB_DIR_PATH . '/includes/responsive-images.php';
@@ -149,3 +149,5 @@ require_once BIGB_DIR_PATH . '/includes/review-notice.php';
 
 // BFCM promotional banner and action link.
 require_once BIGB_DIR_PATH . '/includes/bfcm-notice.php';
+
+} // Everything above uses BIGB_DIR_PATH, so it stays inside the else: when Pro is loaded, the constant points at Pro.
