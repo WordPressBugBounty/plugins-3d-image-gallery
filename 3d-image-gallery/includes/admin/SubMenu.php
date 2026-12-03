@@ -10,11 +10,6 @@ class igbSubMenu {
 		add_action( 'admin_head', [ $this, 'highlightHelpDemoMenu' ] );
 	}
 
-	/**
-	 * Color the "Help & Demos" submenu link so it stands out in the sidebar --
-	 * the same treatment b-testimonials-block gives its own "Demo & Help" entry.
-	 * One inline <style> since the sidebar persists across every admin screen.
-	 */
 	function highlightHelpDemoMenu() { ?>
 		<style>
 			#adminmenu a[href$="page=3d-image-gallery-dashboard"],
@@ -31,11 +26,6 @@ class igbSubMenu {
 	<?php }
 
 	function adminMenu(){
-		// Under the Image Gallery post type's own menu, the way every sibling
-		// plugin with a CPT does it (Video Gallery, Image Viewer, Chart) --
-		// rather than Tools, which is where this lived before the post type
-		// existed. A top-level "Image Gallery" menu with a submenu also called
-		// "Image Gallery" would read as a duplicate, hence "Help & Demos".
 		add_submenu_page(
 			'edit.php?post_type=' . igbPostType::POST_TYPE,
 			__('Help - bPlugins', 'image-gallery'),
@@ -85,12 +75,10 @@ class igbSubMenu {
 
     function adminEnqueueScripts($hook)
     {
-        // The hook suffix follows the new parent: {post_type}_page_{slug}
-        // rather than tools_page_{slug} -- see video-gallery-block-free's
-        // Enqueue.php for the same shape against its own post type.
-        if (igbPostType::POST_TYPE . '_page_3d-image-gallery-dashboard' === $hook) {
+        if (false !== strpos($hook, igbPostType::POST_TYPE . '_page_3d-image-gallery-dashboard')) {
             wp_enqueue_style('ig-admin-style', BIGB_DIR_URL . 'build/admin/dashboard.css', false, BIGB_PLUGIN_VERSION);
             wp_enqueue_script('ig-admin-script', BIGB_DIR_URL . 'build/admin/dashboard.js', ['react', 'react-dom', 'wp-data', "wp-api", "wp-util", "wp-i18n"], BIGB_PLUGIN_VERSION, true);
+            wp_set_script_translations('ig-admin-script', 'image-gallery', BIGB_DIR_PATH . 'languages');
 
             	wp_localize_script('ig-admin-script', 'igAdmin', [
                     'ajaxUrl' => admin_url('admin-ajax.php'),

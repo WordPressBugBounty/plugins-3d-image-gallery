@@ -1,27 +1,33 @@
-# Copyright (C) 2025 bPlugins
+# Copyright (C) 2026 bPlugins
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Image Gallery - Block 2.0.0\n"
+"Project-Id-Version: Image Gallery Block 2.4.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-image-gallery\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-08-21T05:50:02+02:00\n"
+"POT-Creation-Date: 2026-12-02T05:38:44+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: image-gallery\n"
 
 #. Plugin Name of the plugin
 #: index.php
-msgid "Image Gallery - Block"
+msgid "Image Gallery Block"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: index.php
+msgid "https://bplugins.com/"
 msgstr ""
 
 #. Description of the plugin
 #: index.php
-msgid "Create and Display Photo Galleries."
+msgid "Create and display photo gallery/photo album"
 msgstr ""
 
 #. Author of the plugin
@@ -29,49 +35,1218 @@ msgstr ""
 msgid "bPlugins"
 msgstr ""
 
-#. Author URI of the plugin
-#: index.php
-msgid "https://bplugins.com"
+#. translators: %d: Lifetime discount percentage.
+#: includes/admin/Deal.php:94
+msgid "up to %d%%"
 msgstr ""
 
-#: inc/adminMenu.php:44
-#: inc/adminMenu.php:45
-msgid "Image Gallery"
+#. translators: %d: Discount percentage.
+#: includes/admin/Deal.php:96
+msgid "%d%%"
 msgstr ""
 
-#: inc/upgradePage.php:19
-msgid "Image Gallery Block - Upgrade"
+#. translators: %d: Lifetime discount percentage.
+#: includes/admin/Deal.php:123
+msgid "UP TO %d%%"
 msgstr ""
 
-#: inc/upgradePage.php:20
+#. translators: %d: Discount percentage.
+#: includes/admin/Deal.php:125
+msgid "%d%% OFF"
+msgstr ""
+
+#: includes/admin/Deal.php:129
+msgid "Black Friday Deal"
+msgstr ""
+
+#: includes/admin/Deal.php:130
+msgid "Black Friday"
+msgstr ""
+
+#: includes/admin/Pricing.php:26
+#: includes/admin/Pricing.php:27
 msgid "Upgrade"
 msgstr ""
 
-#: build/admin/admin.js:171
-msgid "Download"
+#: includes/admin/SubMenu.php:31
+msgid "Help - bPlugins"
 msgstr ""
 
-#: build/block.json
+#: includes/admin/SubMenu.php:32
+msgid "Help & Demos"
+msgstr ""
+
+#: includes/admin/SubMenu.php:58
+msgid "Invalid security token."
+msgstr ""
+
+#: includes/admin/SubMenu.php:62
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/admin/SubMenu.php:70
+msgid "Setting saved successfully."
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: includes/bfcm-notice.php:585
+msgid "Biggest Black Friday Sale – Flat %s OFF!"
+msgstr ""
+
+#. translators: %s: Pro plugin name
+#: includes/bfcm-notice.php:597
+msgid "Turn ordinary photo galleries into stunning visual experiences. Upgrade to %s to get 3D parallax effects, responsive masonry grids, interactive hexagonal layouts, and smooth story albums during this limited-time sale!"
+msgstr ""
+
+#: includes/bfcm-notice.php:618
+msgid "Unlock PRO Features →"
+msgstr ""
+
+#: includes/bfcm-notice.php:620
+msgid "Dismiss notice"
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: includes/bfcm-notice.php:683
+#: includes/bfcm-notice.php:729
+msgid "Black Friday: %s OFF"
+msgstr ""
+
+#. translators: 1: Coupon code, 2: Last day of the sale, e.g. "December 7th".
+#: includes/bfcm-notice.php:739
+msgid "Use coupon code %1$s (Ends %2$s)."
+msgstr ""
+
+#: includes/bfcm-notice.php:746
+msgid "Claim Discount →"
+msgstr ""
+
+#: includes/bfcm-notice.php:749
+msgid "Dismiss"
+msgstr ""
+
+#: includes/BlockEditor.php:150
+msgid "The gallery builder cannot load."
+msgstr ""
+
+#: includes/BlockEditor.php:151
+msgid "Image Gallery needs the WordPress block editor, and something on this site has switched it off for this screen — usually the Classic Editor plugin, a \"Disable Gutenberg\" plugin, or a theme option. The empty box below is the classic editor; the gallery builder cannot load into it. Switch the block editor back on for this site, or ask your developer to, and this screen will work."
+msgstr ""
+
+#: includes/patterns.php:184
+msgid "Image Galleries"
+msgstr ""
+
+#: includes/patterns.php:199
+msgid "Photo album grid"
+msgstr ""
+
+#: includes/patterns.php:200
+msgid "Three albums in a row, each opening into its own set of photographs. The classic layout for a photography or travel page."
+msgstr ""
+
+#: includes/patterns.php:203
+msgid "Recent work"
+msgstr ""
+
+#: includes/patterns.php:204
+msgid "Three collections from the past year. Open any album to see the full set."
+msgstr ""
+
+#: includes/patterns.php:210
+msgid "Coastline"
+msgstr ""
+
+#: includes/patterns.php:210
+msgid "18 photographs · Spring"
+msgstr ""
+
+#: includes/patterns.php:211
+msgid "Highlands"
+msgstr ""
+
+#: includes/patterns.php:211
+msgid "24 photographs · Summer"
+msgstr ""
+
+#: includes/patterns.php:212
+msgid "After dark"
+msgstr ""
+
+#: includes/patterns.php:212
+msgid "11 photographs · Autumn"
+msgstr ""
+
+#: includes/patterns.php:228
+msgid "Polaroid photo wall"
+msgstr ""
+
+#: includes/patterns.php:229
+msgid "Six tilted Polaroid frames on a wall, each with a caption and a date, for a personal, scrapbook or team page."
+msgstr ""
+
+#: includes/patterns.php:232
+msgid "A year on the wall"
+msgstr ""
+
+#: includes/patterns.php:233
+msgid "Six frames from the last twelve months. Click any one to open it full size."
+msgstr ""
+
+#: includes/patterns.php:242
+msgid "Polaroid Style"
+msgstr ""
+
+#: includes/patterns.php:245
+msgid "Cold light"
+msgstr ""
+
+#: includes/patterns.php:245
+msgid "The river before sunrise"
+msgstr ""
+
+#: includes/patterns.php:246
+msgid "First warm week"
+msgstr ""
+
+#: includes/patterns.php:246
+msgid "Walked out at six for this one"
+msgstr ""
+
+#: includes/patterns.php:247
+msgid "Under the pines"
+msgstr ""
+
+#: includes/patterns.php:247
+msgid "Two hours in, no phone signal"
+msgstr ""
+
+#: includes/patterns.php:248
+msgid "Too bright to shoot"
+msgstr ""
+
+#: includes/patterns.php:248
+msgid "Shot it anyway"
+msgstr ""
+
+#: includes/patterns.php:249
+msgid "Everything gold"
+msgstr ""
+
+#: includes/patterns.php:249
+msgid "The last warm afternoon"
+msgstr ""
+
+#: includes/patterns.php:250
+msgid "Blue hour"
+msgstr ""
+
+#: includes/patterns.php:250
+msgid "Twenty minutes, then gone"
+msgstr ""
+
+#: includes/patterns.php:295
+msgid "Portfolio showcase"
+msgstr ""
+
+#: includes/patterns.php:296
+msgid "Two large cards for a studio or agency, where each project gets room to breathe."
+msgstr ""
+
+#: includes/patterns.php:299
+msgid "Selected projects"
+msgstr ""
+
+#: includes/patterns.php:305
+msgid "Northwind"
+msgstr ""
+
+#: includes/patterns.php:305
+msgid "Brand identity · 2026"
+msgstr ""
+
+#: includes/patterns.php:306
+msgid "Meridian"
+msgstr ""
+
+#: includes/patterns.php:306
+msgid "Packaging · 2025"
+msgstr ""
+
+#: includes/patterns.php:324
+msgid "Product lookbook"
+msgstr ""
+
+#: includes/patterns.php:325
+msgid "A denser four-column set with smaller cards, for a shop lookbook or catalogue page."
+msgstr ""
+
+#: includes/patterns.php:328
+msgid "Autumn lookbook"
+msgstr ""
+
+#: includes/patterns.php:329
+msgid "Four ranges, photographed on location. Tap a card for the full set."
+msgstr ""
+
+#: includes/patterns.php:335
+msgid "Outerwear"
+msgstr ""
+
+#: includes/patterns.php:335
+msgid "9 pieces"
+msgstr ""
+
+#: includes/patterns.php:336
+msgid "Knitwear"
+msgstr ""
+
+#: includes/patterns.php:336
+msgid "12 pieces"
+msgstr ""
+
+#: includes/patterns.php:337
+msgid "Denim"
+msgstr ""
+
+#: includes/patterns.php:337
+msgid "7 pieces"
+msgstr ""
+
+#: includes/patterns.php:338
+msgid "Accessories"
+msgstr ""
+
+#: includes/patterns.php:338
+msgid "15 pieces"
+msgstr ""
+
+#: includes/patterns.php:360
+msgid "gallery"
+msgstr ""
+
+#: includes/patterns.php:361
+msgid "image gallery"
+msgstr ""
+
+#: includes/patterns.php:362
+msgid "image galleries"
+msgstr ""
+
+#: includes/patterns.php:363
+msgid "photo gallery"
+msgstr ""
+
+#: includes/plugin-links.php:20
+msgid "Dashboard!"
+msgstr ""
+
+#: includes/plugin-links.php:35
+msgid "Support"
+msgstr ""
+
+#: includes/plugin-links.php:36
+msgid "Rate ★★★★★"
+msgstr ""
+
+#: includes/PostType.php:59
+#: includes/PostType.php:61
+#: includes/PostType.php:62
+#: build/index.js
+msgid "Image Gallery"
+msgstr ""
+
+#: includes/PostType.php:63
+msgid "Add New"
+msgstr ""
+
+#: includes/PostType.php:64
+msgid "Add New Image Gallery"
+msgstr ""
+
+#: includes/PostType.php:65
+msgid "Edit Image Gallery"
+msgstr ""
+
+#: includes/PostType.php:66
+msgid "New Image Gallery"
+msgstr ""
+
+#: includes/PostType.php:67
+#: includes/PostType.php:68
+msgid "View Image Gallery"
+msgstr ""
+
+#: includes/PostType.php:69
+msgid "Search Image Gallery"
+msgstr ""
+
+#: includes/PostType.php:70
+msgid "No Image Gallery found."
+msgstr ""
+
+#: includes/PostType.php:71
+msgid "No Image Gallery found in Trash."
+msgstr ""
+
+#: includes/PostType.php:72
+msgid "All Image Gallery"
+msgstr ""
+
+#: includes/PostType.php:73
+msgid "Image Gallery Archives"
+msgstr ""
+
+#: includes/PostType.php:74
+msgid "Image Gallery Published"
+msgstr ""
+
+#: includes/PostType.php:75
+msgid "Image Gallery Updated"
+msgstr ""
+
+#: includes/PostType.php:179
+msgid "Shortcode"
+msgstr ""
+
+#: includes/PostType.php:180
+msgid "Date"
+msgstr ""
+
+#: includes/PostType.php:203
+#: build/admin/post.js build/index.js
+msgid "Copy To Clipboard"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/review-notice.php:165
+msgid "Enjoying %s?"
+msgstr ""
+
+#: includes/review-notice.php:170
+msgid "A short review on WordPress.org helps other people find the plugin and tells us what to improve. It takes about a minute."
+msgstr ""
+
+#: includes/review-notice.php:173
+msgid "Leave a review"
+msgstr ""
+
+#: includes/review-notice.php:174
+msgid "Maybe later"
+msgstr ""
+
+#: includes/review-notice.php:175
+msgid "I already did / don't show again"
+msgstr ""
+
+#: build/admin/post.js build/index.js
+msgid "Copied Successfully!"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Black Friday · Cyber Monday"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "You are on the free version. Upgrade at our lowest price of the year and unlock 7 premium gallery layouts, sortable images, overlay and card controls and more."
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "7 Premium Gallery Layout Styles"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Masonry, 3D, hexagonal and more layouts for your photos"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Sortable Image Management"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Drag your images into the order you want"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Title, Overlay & Padding Control"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Style the caption and overlay on every image"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Image Radius, Shadow & Gaps"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Round the corners and set shadows and spacing"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Card Size & Alignment Settings"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Choose the size and alignment of each card"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Container & Slider Styling Options"
+msgstr ""
+
+#: build/admin/dashboard.js
+msgid "Style the gallery container and its slider"
+msgstr ""
+
+#. translators: %s: Last day of the sale.
+#: build/admin/dashboard.js
+msgid "Sale ends %s. Prices are in USD."
+msgstr ""
+
+#: build/index.js
+msgid "Add photos to create your gallery or bulk import from your Media Library."
+msgstr ""
+
+#: build/index.js
+msgid "Add New Item"
+msgstr ""
+
+#: build/index.js
+msgid "Bulk Add from Media Library"
+msgstr ""
+
+#: build/index.js
+msgid "Copy the shortcode and use it anywhere."
+msgstr ""
+
+#: build/index.js
+msgid "Image"
+msgstr ""
+
+#: build/index.js
+msgid "Background"
+msgstr ""
+
+#: build/index.js
+msgid "Title"
+msgstr ""
+
+#: build/index.js
+msgid "Horizontal Position"
+msgstr ""
+
+#: build/index.js
+msgid "Vertical Position"
+msgstr ""
+
+#: build/index.js
+msgid "Image Link"
+msgstr ""
+
+#: build/index.js
+msgid "Alt Text"
+msgstr ""
+
+#: build/index.js
+msgid "Describes the image for screen readers and search engines."
+msgstr ""
+
+#: build/index.js
+msgid "Decorative image (no alt text)"
+msgstr ""
+
+#: build/index.js
+msgid "Subtitle"
+msgstr ""
+
+#: build/index.js
+msgid "Custom Link"
+msgstr ""
+
+#: build/index.js
+msgid "If provided, clicking this item will open the link."
+msgstr ""
+
+#: build/index.js
+msgid "Image Width"
+msgstr ""
+
+#: build/index.js
+msgid "Image Height"
+msgstr ""
+
+#: build/index.js
+msgid "Date Format"
+msgstr ""
+
+#: build/index.js
+msgid "Item Date:"
+msgstr ""
+
+#: build/index.js
+msgid "Assign to Albums:"
+msgstr ""
+
+#: build/index.js
+msgid "Image Top"
+msgstr ""
+
+#: build/index.js
+msgid "Image Left"
+msgstr ""
+
+#: build/index.js
+msgid "Image Right"
+msgstr ""
+
+#: build/index.js
+msgid "Gallery"
+msgstr ""
+
+#: build/index.js
+msgid "Choose a Style"
+msgstr ""
+
+#: build/index.js
+msgid "Gallery Images"
+msgstr ""
+
+#: build/index.js
+msgid "Date Stamp Settings"
+msgstr ""
+
+#: build/index.js
+msgid "Show Date on Images"
+msgstr ""
+
+#: build/index.js
+msgid "Global Date Format"
+msgstr ""
+
+#: build/index.js
+msgid "Apply Global Date (Sets date for all images):"
+msgstr ""
+
+#: build/index.js
+msgid "Add or Remove Items"
+msgstr ""
+
+#: build/index.js
+msgid "Title:"
+msgstr ""
+
+#: build/index.js
+msgid "Subtitle:"
+msgstr ""
+
+#: build/index.js
+msgid "Custom Link:"
+msgstr ""
+
+#: build/index.js
+msgid "If provided, clicking this item will open the link instead of the lightbox."
+msgstr ""
+
+#: build/index.js
+msgid "Images:"
+msgstr ""
+
+#: build/index.js
+msgid "Enter gallery image url"
+msgstr ""
+
+#: build/index.js
+msgid "Remove this Image"
+msgstr ""
+
+#: build/index.js
+msgid "Alt text"
+msgstr ""
+
+#: build/index.js
+msgid "Describes this image for screen readers and search engines."
+msgstr ""
+
+#: build/index.js
+msgid "Add Image"
+msgstr ""
+
+#: build/index.js
+msgid "Bulk Add Images"
+msgstr ""
+
+#: build/index.js
+msgid "Button Colors:"
+msgstr ""
+
+#: build/index.js
+msgid "Remove"
+msgstr ""
+
+#: build/index.js
+msgid "Duplicate"
+msgstr ""
+
+#: build/index.js
+msgid "Add New Gallery Item"
+msgstr ""
+
+#: build/index.js
+msgid "Gallery Settings"
+msgstr ""
+
+#: build/index.js
+msgid "Slide Speed (in seconds):"
+msgstr ""
+
+#: build/index.js
+msgid "Aspect Ratio"
+msgstr ""
+
+#: build/index.js
+msgid "Original (Custom Height)"
+msgstr ""
+
+#: build/index.js
+msgid "Square (1:1)"
+msgstr ""
+
+#: build/index.js
+msgid "Standard (4:3)"
+msgstr ""
+
+#: build/index.js
+msgid "Widescreen (16:9)"
+msgstr ""
+
+#: build/index.js
+msgid "Classic Photo (3:2)"
+msgstr ""
+
+#: build/index.js
+msgid "Portrait (9:16)"
+msgstr ""
+
+#: build/index.js
+msgid "Thumbnail Object Fit"
+msgstr ""
+
+#: build/index.js
+msgid "Cover (Crop to fill)"
+msgstr ""
+
+#: build/index.js
+msgid "Contain (Fit inside)"
+msgstr ""
+
+#: build/index.js
+msgid "Fill (Stretch)"
+msgstr ""
+
+#: build/index.js
+msgid "Item Height:"
+msgstr ""
+
+#: build/index.js
+msgid "Layout Settings"
+msgstr ""
+
+#: build/index.js
+msgid "Columns:"
+msgstr ""
+
+#: build/index.js
+msgid "Column Gap:"
+msgstr ""
+
+#: build/index.js
+msgid "Row Gap:"
+msgstr ""
+
+#: build/index.js
+msgid "Advanced Settings"
+msgstr ""
+
+#: build/index.js
+msgid "Disable Right Click"
+msgstr ""
+
+#: build/index.js
+msgid "Prevent visitors from downloading images via right-click."
+msgstr ""
+
+#: build/index.js
+msgid "Enable Lightbox Popup"
+msgstr ""
+
+#: build/index.js
+msgid "Show Lightbox Image Counter"
+msgstr ""
+
+#: build/index.js
+msgid "Display current image index and total count (e.g. 1 / 10)."
+msgstr ""
+
+#: build/index.js
+msgid "Show Lightbox Fullscreen Button"
+msgstr ""
+
+#: build/index.js
+msgid "Allow visitors to expand the image popup to full screen."
+msgstr ""
+
+#: build/index.js
+msgid "Show Lightbox Download Button"
+msgstr ""
+
+#: build/index.js
+msgid "Allow visitors to download the full-resolution image."
+msgstr ""
+
+#: build/index.js
+msgid "Show Lightbox Share / Copy Link Button"
+msgstr ""
+
+#: build/index.js
+msgid "Allow visitors to share or copy the direct image link."
+msgstr ""
+
+#: build/index.js
+msgid "Enable Load More"
+msgstr ""
+
+#: build/index.js
+msgid "Improve performance by loading a limited number of images initially."
+msgstr ""
+
+#: build/index.js
+msgid "Images Per Load"
+msgstr ""
+
+#: build/index.js
+msgid "Load More Button Text"
+msgstr ""
+
+#: build/index.js
+msgid "Button Font Size"
+msgstr ""
+
+#: build/index.js
+msgid "Button Border Radius"
+msgstr ""
+
+#: build/index.js
+msgid "Albums & Filter Bar"
+msgstr ""
+
+#: build/index.js
+msgid "Enable Filter Bar"
+msgstr ""
+
+#: build/index.js
+msgid "\"All\" Button Text"
+msgstr ""
+
+#: build/index.js
+msgid "Filter Alignment"
+msgstr ""
+
+#: build/index.js
+msgid "Left"
+msgstr ""
+
+#: build/index.js
+msgid "Center"
+msgstr ""
+
+#: build/index.js
+msgid "Right"
+msgstr ""
+
+#: build/index.js
+msgid "Manage Albums / Categories:"
+msgstr ""
+
+#: build/index.js
+msgid "New album name..."
+msgstr ""
+
+#: build/index.js
+msgid "Add"
+msgstr ""
+
+#: build/index.js
+msgid "Delete album"
+msgstr ""
+
+#: build/index.js
+msgid "Watermark"
+msgstr ""
+
+#: build/index.js
+msgid "Enable Watermark"
+msgstr ""
+
+#: build/index.js
+msgid "Watermark Type"
+msgstr ""
+
+#: build/index.js
+msgid "Text"
+msgstr ""
+
+#: build/index.js
+msgid "Image / Logo"
+msgstr ""
+
+#: build/index.js
+msgid "Watermark Logo"
+msgstr ""
+
+#: build/index.js
+msgid "Watermark Text"
+msgstr ""
+
+#: build/index.js
+msgid "Font Size (px)"
+msgstr ""
+
+#: build/index.js
+msgid "Text Color"
+msgstr ""
+
+#: build/index.js
+msgid "Position"
+msgstr ""
+
+#: build/index.js
+msgid "Bottom Right"
+msgstr ""
+
+#: build/index.js
+msgid "Bottom Left"
+msgstr ""
+
+#: build/index.js
+msgid "Top Right"
+msgstr ""
+
+#: build/index.js
+msgid "Top Left"
+msgstr ""
+
+#: build/index.js
+msgid "Opacity"
+msgstr ""
+
+#: build/index.js
+msgid "Apply On"
+msgstr ""
+
+#: build/index.js
+msgid "Both Gallery & Lightbox"
+msgstr ""
+
+#: build/index.js
+msgid "Gallery Cards Only"
+msgstr ""
+
+#: build/index.js
+msgid "Lightbox Popup Only"
+msgstr ""
+
+#: build/index.js
+msgid "Shadow"
+msgstr ""
+
+#: build/index.js
+msgid "Hover Shadow"
+msgstr ""
+
+#: build/index.js
+msgid "Title & Subtitle"
+msgstr ""
+
+#: build/index.js
+msgid "Title Typography"
+msgstr ""
+
+#: build/index.js
+msgid "Subtitle Typography"
+msgstr ""
+
+#: build/index.js
+msgid "Cards & Grid Layout"
+msgstr ""
+
+#: build/index.js
+msgid "Columns"
+msgstr ""
+
+#: build/index.js
+msgid "Cards Width"
+msgstr ""
+
+#: build/index.js
+msgid "Images Height"
+msgstr ""
+
+#: build/index.js
+msgid "Cards Gap"
+msgstr ""
+
+#: build/index.js
+msgid "Card Content & Typography"
+msgstr ""
+
+#: build/index.js
+msgid "Title Color"
+msgstr ""
+
+#: build/index.js
+msgid "Title Margin"
+msgstr ""
+
+#: build/index.js
+msgid "Subtitle / Description"
+msgstr ""
+
+#: build/index.js
+msgid "Description Typography"
+msgstr ""
+
+#: build/index.js
+msgid "Description Color"
+msgstr ""
+
+#: build/index.js
+msgid "Description Margin"
+msgstr ""
+
+#: build/index.js
+msgid "Date Badge"
+msgstr ""
+
+#: build/index.js
+msgid "Date Typography"
+msgstr ""
+
+#: build/index.js
+msgid "Date Color"
+msgstr ""
+
+#: build/index.js
+msgid "Date Margin"
+msgstr ""
+
+#: build/index.js
+msgid "Card Shadows & Elevation"
+msgstr ""
+
+#: build/index.js
+msgid "Card Normal Shadow"
+msgstr ""
+
+#: build/index.js
+msgid "Card Hover Shadow"
+msgstr ""
+
+#: build/index.js
+msgid "Lightbox Modal Style"
+msgstr ""
+
+#: build/index.js
+msgid "Modal Title"
+msgstr ""
+
+#: build/index.js
+msgid "Modal Title Typography"
+msgstr ""
+
+#: build/index.js
+msgid "Modal Title Color"
+msgstr ""
+
+#: build/index.js
+msgid "Modal Description"
+msgstr ""
+
+#: build/index.js
+msgid "Modal Description Typography"
+msgstr ""
+
+#: build/index.js
+msgid "Modal Description Color"
+msgstr ""
+
+#: build/index.js
+msgid "Container"
+msgstr ""
+
+#: build/index.js
+msgid "Border Radius"
+msgstr ""
+
+#: build/index.js
+msgid "Margin"
+msgstr ""
+
+#: build/index.js
+msgid "Padding"
+msgstr ""
+
+#: build/index.js
+msgid "Filter Buttons Style"
+msgstr ""
+
+#: build/index.js
+msgid "Button Colors"
+msgstr ""
+
+#: build/index.js
+msgid "Active Button Colors"
+msgstr ""
+
+#: build/index.js
+msgid "Button Typography"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Share image link"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Download image"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Exit full screen"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Full screen"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Close"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Link copied to clipboard!"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Open image"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Gallery image"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Image viewer"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Previous image"
+msgstr ""
+
+#. translators: %d: image number
+#: build/index.js build/view.js
+msgid "Go to image %d"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Next image"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Previous gallery item"
+msgstr ""
+
+#. translators: %d: item number
+#: build/index.js build/view.js
+msgid "Go to item %d"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "Next gallery item"
+msgstr ""
+
+#: build/index.js build/view.js
+msgid "All"
+msgstr ""
+
+#: build/index.js
+msgid "General"
+msgstr ""
+
+#: build/index.js
+msgid "Style"
+msgstr ""
+
+#: src/block.json
 msgctxt "block title"
 msgid "Image Gallery"
 msgstr ""
 
-#: build/block.json
+#: src/block.json
 msgctxt "block description"
-msgid "Create and Display Photo Galleries"
+msgid "Create responsive image galleries, masonry layouts, lightboxes, and 3D image sliders."
 msgstr ""
 
-#: build/block.json
+#: src/block.json
 msgctxt "block keyword"
 msgid "gallery"
 msgstr ""
 
-#: build/block.json
+#: src/block.json
 msgctxt "block keyword"
 msgid "image gallery"
 msgstr ""
 
-#: build/block.json
+#: src/block.json
 msgctxt "block keyword"
-msgid "image slider"
+msgid "photo gallery"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "masonry"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "lightbox"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "portfolio"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "album"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "slider"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "3d gallery"
+msgstr ""
+
+#: src/block.json
+msgctxt "block keyword"
+msgid "responsive gallery"
 msgstr ""
